@@ -26,9 +26,12 @@ public class GCD {
             int a=n1;
             int b=n2;
             while(b!=0){
-                int temp=b;
-                b=a%b;
-                a=temp;
+//                int temp=b;
+//                b=a%b;
+//                a=temp;
+                int temp=a;
+                a=b;
+                b=temp%b;
             }
             return a;
 
