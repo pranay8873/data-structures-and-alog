@@ -32,7 +32,7 @@ public class MajorityElement {
         int ele=0;
         for(int num :arr){
             if(count==0) ele=num;
-            if (num==ele)
+            if (num==ele)                                    //Boyer–Moore Voting Algorithm
                 count++;
             else count--;
 
